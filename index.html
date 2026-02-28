@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>王者荣耀荣耀水晶夺宝模拟器</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>王者荣耀荣耀水晶夺宝模拟器</h1>
+        
+        <div class="resources">
+            <div class="resource-item">
+                <h2>幸运值: <span id="lucky-value">0</span>/361</h2>
+            </div>
+            <div class="resource-item">
+                <h2>荣耀积分: <span id="honor-points">0</span></h2>
+            </div>
+            <div class="resource-item">
+                <h2>荣耀水晶: <span id="crystals">0</span></h2>
+            </div>
+            <div class="resource-item">
+                <h2>点券: <span id="dianquan">0</span></h2>
+            </div>
+        </div>
+        
+        <div class="recharge-area">
+            <h3>充值</h3>
+            <div class="recharge-buttons">
+                <button class="recharge-button" data-amount="1">1元 (10点券)</button>
+                <button class="recharge-button" data-amount="6">6元 (60点券)</button>
+                <button class="recharge-button" data-amount="18">18元 (180点券)</button>
+                <button class="recharge-button" data-amount="30">30元 (300点券)</button>
+                <button class="recharge-button" data-amount="68">68元 (680点券)</button>
+                <button class="recharge-button" data-amount="128">128元 (1280点券)</button>
+                <button class="recharge-button" data-amount="198">198元 (1980点券)</button>
+                <button class="recharge-button" data-amount="328">328元 (3280点券)</button>
+                <button class="recharge-button" data-amount="648">648元 (6480点券)</button>
+                <button class="recharge-button" data-amount="1298">1298元 (12980点券)</button>
+            </div>
+            <div class="buy-points">
+                <h3>购买积分</h3>
+                <div class="buy-points-controls">
+                    <div class="slider-container">
+                        <label for="buy-points-slider">购买数量: <span id="buy-points-amount">1</span> 次</label>
+                        <input type="range" id="buy-points-slider" min="1" max="1" value="1" class="buy-points-slider">
+                    </div>
+                    <p class="cost-info">消耗: <span id="buy-points-cost">60</span> 点券</p>
+                    <button class="buy-points-button" id="buy-points-button">购买积分</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="lottery-area">
+            <div class="lottery-button" id="lottery-button">
+                <span>单次抽奖 (60积分)</span>
+            </div>
+            <div class="lottery-button five-times" id="five-times-button">
+                <span>五连抽 (270积分)</span>
+            </div>
+        </div>
+        
+        <div class="result-area">
+            <h3>抽奖结果</h3>
+            <div id="result-container"></div>
+        </div>
+        
+        <div class="exchange-area">
+            <h3>兑换商店</h3>
+            <div class="exchange-list" id="exchange-list">
+                <!-- 皮肤兑换项将通过JavaScript动态生成 -->
+            </div>
+        </div>
+        
+        <div class="history-area">
+            <h3>历史记录</h3>
+            <div id="history-container"></div>
+        </div>
+        
+        <div class="reset-button" id="reset-button">
+            <span>重置幸运值</span>
+        </div>
+    </div>
+    
+    <!-- 荣耀水晶抽中动画 -->
+    <div class="crystal-animation" id="crystal-animation">
+        <div class="crystal-effect">
+            <h2>恭喜抽中荣耀水晶！</h2>
+            <div class="crystal-image"></div>
+        </div>
+    </div>
+    
+    <!-- 兑换成功动画 -->
+    <div class="exchange-animation" id="exchange-animation">
+        <div class="exchange-effect">
+            <h2>兑换成功！</h2>
+            <div class="exchange-content">
+                <p>获得皮肤：<span id="exchange-skin-name"></span></p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

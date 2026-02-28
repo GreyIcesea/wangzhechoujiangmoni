@@ -1,0 +1,668 @@
+/* 全局样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #1a1a1a;
+    color: #fff;
+    background-image: url('https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=Chinese%20fantasy%20game%20background%20with%20golden%20elements%2C%20dark%20theme&image_size=landscape_16_9');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.8);
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+}
+
+/* 标题样式 */
+h1 {
+    text-align: center;
+    color: #ffd700;
+    margin-bottom: 30px;
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.8);
+    font-size: 28px;
+}
+
+h2, h3 {
+    color: #ffd700;
+    margin: 20px 0;
+}
+
+/* 资源显示区域 */
+.resources {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.resource-item {
+    text-align: center;
+    padding: 15px;
+    background-color: rgba(255, 215, 0, 0.1);
+    border-radius: 8px;
+    border: 1px solid #ffd700;
+    flex: 1;
+    min-width: 200px;
+}
+
+.resource-item h2 {
+    margin: 0;
+    font-size: 18px;
+}
+
+#lucky-value, #honor-points, #crystals {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ffd700;
+}
+
+/* 充值区域 */
+.recharge-area {
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 8px;
+    border: 1px solid #ffd700;
+}
+
+.recharge-buttons {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.recharge-button {
+    padding: 10px;
+    background-color: #4169e1;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.recharge-button:hover {
+    background-color: #6495ed;
+    transform: scale(1.05);
+}
+
+.buy-points {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.buy-points-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.slider-container {
+    width: 100%;
+    max-width: 400px;
+}
+
+.slider-container label {
+    display: block;
+    text-align: center;
+    margin-bottom: 10px;
+    color: #ffd700;
+    font-weight: bold;
+}
+
+.buy-points-slider {
+    width: 100%;
+    height: 8px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+    outline: none;
+    -webkit-appearance: none;
+}
+
+.buy-points-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    background: #ffd700;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(255, 215, 0, 0.8);
+}
+
+.buy-points-slider::-moz-range-thumb {
+    width: 20px;
+    height: 20px;
+    background: #ffd700;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(255, 215, 0, 0.8);
+    border: none;
+}
+
+.cost-info {
+    color: #ffd700;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.buy-points-button {
+    padding: 12px 24px;
+    background-color: #228b22;
+    color: #fff;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+.buy-points-button:hover {
+    background-color: #32cd32;
+    transform: scale(1.05);
+}
+
+/* 抽奖区域 */
+.lottery-area {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.lottery-button {
+    width: 200px;
+    height: 60px;
+    background-color: #ff4500;
+    color: #fff;
+    border: none;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(255, 69, 0, 0.5);
+    position: relative;
+    overflow: hidden;
+}
+
+.lottery-button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(255, 69, 0, 0.7);
+}
+
+.lottery-button.five-times {
+    background-color: #9932cc;
+    box-shadow: 0 4px 10px rgba(153, 50, 204, 0.5);
+}
+
+.lottery-button.five-times:hover {
+    box-shadow: 0 6px 15px rgba(153, 50, 204, 0.7);
+}
+
+.lottery-button::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(
+        to bottom right,
+        rgba(255, 255, 255, 0) 0%,
+        rgba(255, 255, 255, 0.3) 50%,
+        rgba(255, 255, 255, 0) 100%
+    );
+    transform: rotate(45deg);
+    animation: shine 3s infinite;
+}
+
+@keyframes shine {
+    0% { transform: translateX(-100%) rotate(45deg); }
+    100% { transform: translateX(100%) rotate(45deg); }
+}
+
+/* 结果区域 */
+.result-area {
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 8px;
+    border: 1px solid #ffd700;
+}
+
+#result-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 10px;
+    min-height: 100px;
+}
+
+.reward-item {
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+    min-width: 120px;
+    animation: fadeIn 0.5s ease-in-out;
+    position: relative;
+    overflow: hidden;
+}
+
+.reward-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        to bottom,
+        rgba(255, 255, 255, 0.2) 0%,
+        rgba(255, 255, 255, 0) 100%
+    );
+}
+
+.reward-item.crystal {
+    background-color: rgba(255, 215, 0, 0.3);
+    border: 2px solid #ffd700;
+    color: #ffd700;
+    animation: glow 1s ease-in-out infinite alternate, bounce 0.5s ease-in-out;
+}
+
+.reward-item.skin {
+    background-color: rgba(128, 0, 128, 0.3);
+    border: 2px solid #9400d3;
+    color: #e6e6fa;
+    animation: fadeIn 0.5s ease-in-out, bounce 0.5s ease-in-out;
+}
+
+.reward-item.hero {
+    background-color: rgba(0, 128, 128, 0.3);
+    border: 2px solid #00ced1;
+    color: #e0ffff;
+    animation: fadeIn 0.5s ease-in-out, bounce 0.5s ease-in-out;
+}
+
+.reward-item.fragment {
+    background-color: rgba(128, 128, 128, 0.3);
+    border: 2px solid #808080;
+    color: #d3d3d3;
+    animation: fadeIn 0.5s ease-in-out, bounce 0.5s ease-in-out;
+}
+
+.reward-item.coin {
+    background-color: rgba(255, 165, 0, 0.3);
+    border: 2px solid #ffa500;
+    color: #ffd700;
+    animation: fadeIn 0.5s ease-in-out, bounce 0.5s ease-in-out;
+}
+
+.reward-item.experience {
+    background-color: rgba(0, 128, 0, 0.3);
+    border: 2px solid #008000;
+    color: #90ee90;
+    animation: fadeIn 0.5s ease-in-out, bounce 0.5s ease-in-out;
+}
+
+.reward-item.rose {
+    background-color: rgba(255, 0, 0, 0.3);
+    border: 2px solid #ff0000;
+    color: #ffb6c1;
+    animation: fadeIn 0.5s ease-in-out, bounce 0.5s ease-in-out;
+}
+
+@keyframes bounce {
+    0% { transform: scale(0.5); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+/* 兑换区域 */
+.exchange-area {
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 8px;
+    border: 1px solid #ffd700;
+}
+
+.exchange-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 10px;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.exchange-item {
+    padding: 15px;
+    background-color: rgba(255, 215, 0, 0.1);
+    border-radius: 8px;
+    border: 1px solid #ffd700;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.exchange-item:hover {
+    transform: scale(1.05);
+    background-color: rgba(255, 215, 0, 0.2);
+}
+
+.exchange-item h4 {
+    color: #ffd700;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.exchange-button {
+    padding: 8px 16px;
+    background-color: #228b22;
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+.exchange-button:hover {
+    background-color: #32cd32;
+    transform: scale(1.05);
+}
+
+.exchange-button:disabled {
+    background-color: #696969;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* 历史记录区域 */
+.history-area {
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 8px;
+    border: 1px solid #ffd700;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+#history-container {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-top: 10px;
+}
+
+.history-item {
+    padding: 8px;
+    border-radius: 5px;
+    font-size: 14px;
+    animation: slideIn 0.3s ease-in-out;
+}
+
+/* 重置按钮 */
+.reset-button {
+    display: block;
+    width: 200px;
+    height: 50px;
+    background-color: #696969;
+    color: #fff;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    transition: all 0.3s ease;
+}
+
+.reset-button:hover {
+    background-color: #808080;
+    transform: scale(1.05);
+}
+
+/* 荣耀水晶抽中动画 */
+.crystal-animation {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.5s ease;
+}
+
+.crystal-animation.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.crystal-effect {
+    text-align: center;
+    animation: pulse 2s ease-in-out;
+}
+
+.crystal-effect h2 {
+    font-size: 36px;
+    color: #ffd700;
+    text-shadow: 0 0 20px rgba(255, 215, 0, 0.8);
+    margin-bottom: 30px;
+    animation: glow 1s ease-in-out infinite alternate;
+}
+
+.crystal-image {
+    width: 200px;
+    height: 200px;
+    background-image: url('https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=glowing%20golden%20crystal%20with%20sparkles%2C%20Chinese%20fantasy%20style&image_size=square_hd');
+    background-size: cover;
+    background-position: center;
+    border-radius: 50%;
+    animation: rotate 3s linear infinite, glow 1s ease-in-out infinite alternate;
+    box-shadow: 0 0 50px rgba(255, 215, 0, 0.8);
+}
+
+@keyframes pulse {
+    0% { transform: scale(0.5); opacity: 0; }
+    50% { transform: scale(1.1); opacity: 1; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes rotate {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* 动画效果 */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes glow {
+    from {
+        box-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+    }
+    to {
+        box-shadow: 0 0 20px rgba(255, 215, 0, 0.8);
+    }
+}
+
+/* 滚动条样式 */
+.history-area::-webkit-scrollbar,
+.exchange-list::-webkit-scrollbar {
+    width: 8px;
+}
+
+.history-area::-webkit-scrollbar-track,
+.exchange-list::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+}
+
+.history-area::-webkit-scrollbar-thumb,
+.exchange-list::-webkit-scrollbar-thumb {
+    background: rgba(255, 215, 0, 0.5);
+    border-radius: 4px;
+}
+
+.history-area::-webkit-scrollbar-thumb:hover,
+.exchange-list::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 215, 0, 0.8);
+}
+
+/* 兑换成功动画 */
+.exchange-animation {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.5s ease;
+}
+
+.exchange-animation.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.exchange-effect {
+    text-align: center;
+    animation: pulse 2s ease-in-out;
+}
+
+.exchange-effect h2 {
+    font-size: 36px;
+    color: #4CAF50;
+    text-shadow: 0 0 20px rgba(76, 175, 80, 0.8);
+    margin-bottom: 30px;
+    animation: glow-green 1s ease-in-out infinite alternate;
+}
+
+.exchange-content {
+    background-color: rgba(76, 175, 80, 0.2);
+    padding: 30px;
+    border-radius: 15px;
+    border: 2px solid #4CAF50;
+    box-shadow: 0 0 50px rgba(76, 175, 80, 0.5);
+}
+
+.exchange-content p {
+    color: #fff;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.exchange-content span {
+    color: #4CAF50;
+    font-weight: bold;
+    font-size: 24px;
+    text-shadow: 0 0 10px rgba(76, 175, 80, 0.8);
+}
+
+@keyframes glow-green {
+    from {
+        box-shadow: 0 0 10px rgba(76, 175, 80, 0.5);
+    }
+    to {
+        box-shadow: 0 0 20px rgba(76, 175, 80, 0.8);
+    }
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .container {
+        padding: 10px;
+    }
+    
+    h1 {
+        font-size: 24px;
+    }
+    
+    .resources {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .resource-item {
+        width: 100%;
+    }
+    
+    .lottery-area {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .lottery-button {
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    .recharge-buttons {
+        grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    }
+    
+    .exchange-list {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    }
+}
